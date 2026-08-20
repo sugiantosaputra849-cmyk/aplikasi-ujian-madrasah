@@ -1,0 +1,6 @@
+{
+  "name": "Portal Ujian Anti Nyontek",
+  "description": "Aplikasi portal ujian online anti-nyontek dengan sistem deteksi kecurangan, auto-block, dan manajemen data siswa masal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
